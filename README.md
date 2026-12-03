@@ -9,14 +9,18 @@ I'm a PR person, not a developer. I'm learning to build with AI, with the goal o
 - Integrated marketing communications (PR, social, branding, web)
 - Brand storytelling for brands in any industry
 
-## What I'm exploring
-- How AI tools can support everyday PR work
-- Turning my PR playbooks into small, reusable tools
-- Writing about what works and what doesn't
+## PR Engineer Toolkit
+I turn the repetitive parts of PR into small, free tools. The web tools run in your browser and never upload your files.
+**[See the whole toolkit →](https://github.com/rizky-wicaksono/pr-engineer-tools)**
 
-## Tools
-- [File Shrinker](https://rizky-wicaksono.github.io/file-shrinker/): make PDFs, videos and audio small enough to email, right in your browser. Files are never uploaded. ([source](https://github.com/rizky-wicaksono/file-shrinker))
-- All tools: https://rizky-wicaksono.github.io/tools/
+| Tool | What it handles | |
+|---|---|---|
+| [File Shrinker](https://rizky-wicaksono.github.io/file-shrinker/) | Press kits and videos too big to email | [code](https://github.com/rizky-wicaksono/file-shrinker) |
+| [Metadata Cleaner](https://rizky-wicaksono.github.io/metadata-cleaner/) | Hidden names, comments and tracked changes in press releases | [code](https://github.com/rizky-wicaksono/metadata-cleaner) |
+| [QR Code Generator](https://rizky-wicaksono.github.io/qr-code-generator/) | QR codes for print that never expire | [code](https://github.com/rizky-wicaksono/qr-code-generator) |
+| [News Clipper](https://rizky-wicaksono.github.io/news-clipper/) | Same-size article screenshots and a clipping list | [code](https://github.com/rizky-wicaksono/news-clipper) |
+
+Why a PR person builds tools: [What is a PR engineer?](https://rizky-wicaksono.github.io/guides/what-is-a-pr-engineer/)
 
 ## Find me
 - Website: https://rizky-wicaksono.github.io/
