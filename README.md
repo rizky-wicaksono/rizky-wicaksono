@@ -4,6 +4,8 @@
 
 I'm a PR person, not a developer. I'm learning to build with AI, with the goal of cutting the repetitive parts of PR (media monitoring, first drafts, list-building, reporting) so there's more time for strategy and relationships.
 
+That's my idea of a **public relations engineer**: AI tools that take over repetitive PR work like media monitoring, drafts, media lists and reporting. Try them under the Tools menu on [my website](https://rizky-wicaksono.github.io/).
+
 ## What I do
 - Media relations and press campaigns
 - Integrated marketing communications (PR, social, branding, web)
