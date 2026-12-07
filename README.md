@@ -17,10 +17,10 @@ I turn the repetitive parts of PR into small, free tools. The web tools run in y
 
 | Tool | What it handles | |
 |---|---|---|
-| [File Shrinker](https://rizky-wicaksono.github.io/file-shrinker/) | Press kits and videos too big to email | [code](https://github.com/rizky-wicaksono/file-shrinker) |
-| [Metadata Cleaner](https://rizky-wicaksono.github.io/metadata-cleaner/) | Hidden names, comments and tracked changes in press releases | [code](https://github.com/rizky-wicaksono/metadata-cleaner) |
-| [QR Code Generator](https://rizky-wicaksono.github.io/qr-code-generator/) | QR codes for print that never expire | [code](https://github.com/rizky-wicaksono/qr-code-generator) |
-| [News Clipper](https://rizky-wicaksono.github.io/news-clipper/) | Same-size article screenshots and a clipping list | [code](https://github.com/rizky-wicaksono/news-clipper) |
+| [Shrinko (File Shrinker)](https://rizky-wicaksono.github.io/file-shrinker/) | Press kits and videos too big to email | [code](https://github.com/rizky-wicaksono/file-shrinker) |
+| [Scrubo (Metadata Cleaner)](https://rizky-wicaksono.github.io/metadata-cleaner/) | Hidden names, comments and tracked changes in press releases | [code](https://github.com/rizky-wicaksono/metadata-cleaner) |
+| [Scano (QR Code Generator)](https://rizky-wicaksono.github.io/qr-code-generator/) | QR codes for print that never expire | [code](https://github.com/rizky-wicaksono/qr-code-generator) |
+| [Clipo (News Clipper)](https://rizky-wicaksono.github.io/news-clipper/) | Same-size article screenshots and a clipping list | [code](https://github.com/rizky-wicaksono/news-clipper) |
 
 Why a PR person builds tools: [What is a PR engineer?](https://rizky-wicaksono.github.io/guides/what-is-a-pr-engineer/)
 
